@@ -1,0 +1,54 @@
+# Node.js dependencies and generated output
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+build/
+dist/
+
+# Local environment variables (keep only documented templates)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments, bytecode, test and tool caches
+.venv/
+**/.venv/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases, vector stores, and source PDFs
+/backend/data/chroma/
+**/chroma/
+/backend/data/documents/*.pdf
+!/backend/data/documents/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+
+# Local build/editor artifacts
+*.tsbuildinfo
+.tsupgrader/
+
+# Private keys and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+**/credentials.json
+service-account*.json
+**/service-account*.json
+secrets.*
+**/secrets.*
